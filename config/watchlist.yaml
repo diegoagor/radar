@@ -40,3 +40,9 @@ entities:
     query: 'ING (ciberataque OR hackeo OR ransomware OR brecha OR filtración)'
     lang: es
     country: ES
+
+  - name: NVIDIA
+    category: company
+    query: 'NVIDIA (stock news high impact)'
+    lang: es
+    country: ES
