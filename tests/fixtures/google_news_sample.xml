@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>"Telefónica" ciberataque - Google News</title>
+    <item>
+      <title>Telefónica investiga un posible ciberataque a sus sistemas - El País</title>
+      <link>https://news.google.com/rss/articles/AAA</link>
+      <pubDate>Fri, 27 Nov 2026 09:15:00 GMT</pubDate>
+      <source url="https://elpais.com">El País</source>
+    </item>
+    <item>
+      <title>Telefónica investiga un posible ciberataque a sus sistemas - Expansión</title>
+      <link>https://news.google.com/rss/articles/BBB</link>
+      <pubDate>Fri, 27 Nov 2026 10:02:00 GMT</pubDate>
+      <source url="https://expansion.com">Expansión</source>
+    </item>
+    <item>
+      <title>Telefónica presenta resultados del tercer trimestre - Cinco Días</title>
+      <link>https://news.google.com/rss/articles/CCC</link>
+      <pubDate>Thu, 26 Nov 2026 07:30:00 GMT</pubDate>
+      <source url="https://cincodias.elpais.com">Cinco Días</source>
+    </item>
+    <item>
+      <title></title>
+      <link>https://news.google.com/rss/articles/DDD</link>
+    </item>
+  </channel>
+</rss>

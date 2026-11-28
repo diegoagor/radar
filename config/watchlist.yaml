@@ -1,0 +1,36 @@
+# Entities to monitor. Each one becomes a Google News RSS search.
+# - name: stable identifier (used in the database)
+# - category: free label, useful later for triggers (company / football / ...)
+# - query: Google News search syntax (quotes, OR, -exclusions work)
+# - lang / country: edition of Google News to query
+
+entities:
+  - name: telefonica
+    category: company
+    query: '"Telefónica" (ciberataque OR hackeo OR ransomware OR brecha OR filtración)'
+    lang: es
+    country: ES
+
+  - name: santander
+    category: company
+    query: '"Banco Santander" (ciberataque OR hackeo OR ransomware OR brecha OR filtración)'
+    lang: es
+    country: ES
+
+  - name: inditex
+    category: company
+    query: '"Inditex" (ciberataque OR hackeo OR ransomware OR brecha OR filtración)'
+    lang: es
+    country: ES
+
+  - name: river_plate
+    category: football
+    query: '"River Plate"'
+    lang: es
+    country: AR
+
+  - name: big_transfers
+    category: football
+    query: 'fichaje récord millones (euros OR dólares)'
+    lang: es
+    country: ES
