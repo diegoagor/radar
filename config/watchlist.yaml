@@ -34,3 +34,9 @@ entities:
     query: 'fichaje récord millones (euros OR dólares)'
     lang: es
     country: ES
+
+  - name: ING
+    category: company
+    query: 'ING (ciberataque OR hackeo OR ransomware OR brecha OR filtración)'
+    lang: es
+    country: ES
